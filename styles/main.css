@@ -57,11 +57,7 @@ body {
     font-size: clamp(1.5rem, 3vw, 2.5rem);
     letter-spacing: 0.1em;
     font-weight: 700;
-    background: var(--leopard);
-    background-size: 350px;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: black;
     transition: transform 0.2s;
     white-space: nowrap;
 }
@@ -79,6 +75,8 @@ body {
 .links a:nth-child(6) { animation: float6 25s ease-in-out infinite; }
 .links a:nth-child(7) { animation: float7 33s ease-in-out infinite; }
 .links a:nth-child(8) { animation: float8 29s ease-in-out infinite; }
+.links a:nth-child(9) { animation: float9 31s ease-in-out infinite; }
+.links a:nth-child(10) { animation: float10 34s ease-in-out infinite; }
 
 @keyframes float1 {
     0%, 100% { top: 10%; left: 5%; }
@@ -134,4 +132,18 @@ body {
     25% { top: 75%; left: 75%; }
     50% { top: 10%; left: 60%; }
     75% { top: 65%; left: 20%; }
+}
+
+@keyframes float9 {
+    0%, 100% { top: 25%; left: 30%; }
+    25% { top: 70%; left: 45%; }
+    50% { top: 85%; left: 5%; }
+    75% { top: 5%; left: 45%; }
+}
+
+@keyframes float10 {
+    0%, 100% { top: 70%; left: 30%; }
+    25% { top: 85%; left: 5%; }
+    50% { top: 68%; left: 15%; }
+    75% { top: 85%; left: 45%; }
 }
